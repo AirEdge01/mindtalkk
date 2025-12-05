@@ -1,0 +1,1051 @@
+*{
+    padding: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:Helvetica, Arial, Lucida  , sans-serif;
+}
+nav{
+    display: flex;
+    padding: 10px;
+    margin-top: 15px;
+    position: sticky;
+    background-color: white;
+    top: 0;
+    z-index: 80;
+    height: 100px;
+}
+.nav-bar{
+    position: sticky;
+}
+.list{
+    display: flex;
+    text-decoration: none;
+    gap: 20px;
+    margin-left: 450px;
+}
+.list li{
+    display: flex;
+    gap: 30px;
+    font-weight:800;
+}
+.list li:hover{
+    color:#ffc008 ;
+}
+.dis{
+    display: flex;
+    margin-left:150px;
+    margin-top:30px ;
+}
+.dis .r{
+    color:#ffc008 ;
+    font-size: larger;
+}
+.dis .at{
+    line-height: 1.4;
+}
+.dis span{
+    color: #ffc008;
+    font-weight: 600;
+    font-size: large;
+}
+.dis .btn1{
+    padding:25px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border: 1px solid #acacad;
+    border-radius: 10px;
+    font-size:40px;
+    color: #acacad;
+}
+.tallk{
+    display: flex;
+    gap: 90px;
+    margin-left: 150px;
+}
+.logo{
+    display: flex;
+    gap: 200px;
+    margin-top: 170px;
+    margin-left: 270px;
+    align-items: center;
+}
+.streams{
+    text-align: center;
+}
+.kash{
+    align-items: center;
+    text-align: center;
+    font-size:25px;
+}
+.feat{
+    background-color: #3d3d3d;
+    padding: 60px;
+}
+.feated{
+    display: flex;
+    gap: 50px;
+    margin-left: 100px;
+}
+.features{
+    margin-left: 70px;
+    margin-top: 50px;
+    font-size: 35px;
+    text-decoration:underline #ffc008  ;
+    color: white;
+}
+.img{
+    margin-top: 70px;
+    margin-right: 50px;
+}
+.founder{
+    color: white;
+    font-size: 13px;
+}
+.name{
+    color:#ffc008  ;
+}
+.creative{
+    color: white;
+    line-height: 1.4;
+    font-size: 15px;
+}
+.sec{
+    margin-top: 90px;
+}
+.sec .why{
+    text-decoration: underline  #ffc008;
+    margin-left: 190px;
+    font-size: 40px;
+}
+
+.img2{
+    display: flex;
+     gap: 90px; 
+    align-items: center;
+    margin-left: 190px;
+    margin-top: 100px;
+    border-radius: 40px;
+    padding: 20px;
+}
+.img2 img{
+    border-radius: 15px;
+}
+.lock{
+    margin-bottom: 20px;
+    line-height: 1.35;
+}
+.loc{
+    line-height: 1.2;
+}
+.landing{
+    position: relative;
+    display: inline-block;
+
+}
+.matters{
+    position: absolute; 
+    color:white;
+    text-align: center;
+    margin-left: 550px;
+    margin-top: 50px;
+    font-size: 50px;
+    font-weight: 600;
+}
+.oct{
+    background-color: #f6f6f7;
+    display: flex;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.june{
+    margin-left: 80px;
+    margin-top: 100px;
+}
+.ai{
+    display: flex;
+    gap: 50px;
+    margin-left: 80px;
+}
+.tech{
+    margin-top: 60px;
+    line-height: 1.7;
+}
+.jpg{
+    box-shadow:#f6f6f7 10px 5px;
+    margin-top: 60px;
+    
+}
+.btn2{
+    font-size: 15px;
+    border: 1px solid #ffc008;
+    padding: 12px;
+    background-color: #ffc008;
+    font-weight:600 ;
+    border-radius: 10px;
+}
+.sqi{
+    display: flex;
+    margin-left: 20px;
+    margin-top: 90px;
+    border-radius: 10p;
+}
+.imgi{
+    border-radius: 10px;
+    margin-left: 170px;
+}
+.session h3{
+    font-size: 40px;
+    margin-left:150px;
+    text-decoration: underline  #ffc008;
+    margin-top: 190px;
+}
+.btn3{
+    font-size: 15px;
+    padding: 10px;
+    border: 1px;
+    background-color: #ffc008;
+    border-radius: 5px;
+}
+.gparent{
+    color: #f6f6f7;
+    background-color: black;
+    margin-top: 30px;
+    padding: 50px;
+}
+
+.parent{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    
+}
+.talk  .mind{
+    text-decoration: underline #ffc008  ;
+    font-size: 30px;
+    margin-left: 100px;
+}
+.photo{
+    margin-top: 80px;
+    margin-left: 100px;
+}
+.btn4{
+    margin-top: 25px;
+    margin-left: 90px;
+    font-size: larger;
+    border: 1px;
+    padding: 10px;
+    background-color: #ffc008;
+    border-radius: 5px;
+    font-weight: 600;
+}.grow{
+    position: relative;
+    display: inline-block;
+    margin-left: 150px;
+    
+}
+.grow{
+    position: absolute;
+    text-align: center;
+    margin-left: 400px;
+    margin-top: 150px;
+    font-style: italic;
+    line-height: 1.5;
+}
+.got{
+    display: flex;
+    gap: 300px;
+    margin-left: 100px;
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
+.got h1{
+    text-decoration: underline  #ffc008;
+    font-size:60px;
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.got p{
+    margin-left: 100px;
+}
+.btn5{
+    padding: 15px ;
+    padding-right: 583px;
+    border-radius: 10px;
+    border: 1px solid   black;
+    background-color: transparent;
+    font-size: 17px;
+}
+.btn6{
+    padding: 15px ;
+    padding-right: 468px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 17px
+}
+.btn7{
+    padding: 15px ;
+    padding-right: 438px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 17px
+}
+.btn8{
+    padding: 15px ;
+    padding-right: 413px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 17px
+}
+.btn9{
+    padding: 15px ;
+    padding-right: 343px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 17px
+}
+.btnA{
+    padding: 15px ;
+    padding-right: 267px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 17px
+}
+ .sign{
+    background-color: #020766;
+    color: white;
+    padding: 30px;
+}
+ .up{
+    margin-left: 150px;
+    font-size: xx-large;
+ }
+ .are{
+    margin-left: 150px;
+    line-height: 1.3;
+ }
+ .get{
+    padding:15px;
+    background-color: #3d3d3d;
+    color: white;
+ }
+ .with{
+    margin-left: 220px;
+    font-size:13px;
+ }
+ .done{
+    display: flex;
+    gap: 30px;
+    margin-left: 600px;
+    margin-top: 10px;
+ }
+ .done h1{
+    color: #3d3d3d;
+    font-size: 30px;
+ }
+
+
+
+
+ /* --- EXISTING CSS ABOVE --- */
+
+/* --- MEDIA QUERIES FOR RESPONSIVE DESIGN --- */
+
+/* Medium screens (tablet) */
+@media (max-width: 1024px) {
+    .list {
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .dis {
+        flex-direction: column;
+        margin-left: 20px;
+        margin-top: 30px;
+    }
+    .tallk {
+        flex-direction: column;
+        gap: 50px;
+        margin-left: 20px;
+    }
+    .logo {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 50px;
+        margin-top: 50px;
+    }
+    .feated {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 30px;
+    }
+    .img2 {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 30px;
+    }
+    .oct, .ai, .sqi, .parent, .got {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 20px;
+    }
+    .session h3 {
+        margin-left: 20px;
+        font-size: 30px;
+    }
+    .matters {
+        margin-left: 20px;
+        font-size: 40px;
+    }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 768px) {
+    .dis h1, .dis .r, .dis span {
+        font-size: 1rem;
+    }
+    .dis .btn1 {
+        padding: 15px 25px;
+        font-size: 30px;
+    }
+    .features {
+        font-size: 28px;
+        margin-left: 0;
+    }
+    .tech {
+        font-size: 0.9rem;
+        margin-top: 20px;
+    }
+    .tallk video {
+        width: 100%;
+        max-width: 400px;
+    }
+    .imgi, .photo, .logo, .feated, .ai, .sqi, .parent, .got {
+        margin-left: 0;
+    }
+    .got h1 {
+        font-size: 40px;
+        margin-left: 0;
+    }
+    .matters {
+        font-size: 30px;
+        margin-left: 20px;
+    }
+    .btn2, .btn3, .btn4, .btn5, .btn6, .btn7, .btn8, .btn9, .btnA {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
+/* Extra small screens (phones) */
+@media (max-width: 480px) {
+    .dis h1, .dis .r, .dis span {
+        font-size: 0.9rem;
+    }
+    .dis .btn1 {
+        padding: 10px 15px;
+        font-size: 25px;
+    }
+    .logo div h1, .logo div p {
+        font-size: 0.9rem;
+    }
+    .feated, .img2, .ai, .sqi, .parent, .got {
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+    }
+    .matters {
+        font-size: 24px;
+        margin-left: 15px;
+    }
+    .got h1 {
+        font-size: 32px;
+        margin-left: 0;
+    }
+}
+/* ...existing code... */
+*{
+    padding: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:Helvetica, Arial, Lucida  , sans-serif;
+}
+
+/* Prevent page horizontal overflow */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Constrain content in a centered container to avoid huge left margins */
+.container-fixed {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+/* --- NAV / GLOBAL --- */
+nav{
+    display: flex;
+    padding: 10px 16px;
+    margin-top: 15px;
+    position: sticky;
+    background-color: white;
+    top: 0;
+    z-index: 80;
+    height: auto; /* allow height to shrink on small screens */
+    align-items: center;
+    width: 100%;
+}
+.nav-bar{
+    position: static;
+}
+.list{
+    display: flex;
+    text-decoration: none;
+    gap: 20px;
+    margin-left: 0; /* remove fixed large left margin */
+    margin-right: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.list li{
+    display: flex;
+    gap: 30px;
+    font-weight:800;
+    white-space: nowrap; /* avoid items wrapping weirdly */
+}
+.list li:hover{
+    color:#ffc008 ;
+}
+
+/* HERO / INTRO */
+.dis{
+    display: flex;
+    margin: 0 auto;
+    margin-top:30px ;
+    gap: 24px;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.dis .r{
+    color:#ffc008 ;
+    font-size: larger;
+}
+.dis .at{
+    line-height: 1.4;
+}
+.dis span{
+    color: #ffc008;
+    font-weight: 600;
+    font-size: large;
+}
+.dis .btn1{
+    padding:25px;
+    padding-right: 40px;
+    padding-left: 40px;
+    border: 1px solid #acacad;
+    border-radius: 10px;
+    font-size:40px;
+    color: #acacad;
+}
+
+/* TALLK / ABOUT SECTION */
+.tallk{
+    display: flex;
+    gap: 24px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.logo{
+    display: flex;
+    gap: 32px;
+    margin-top: 40px;
+    margin-left: 0;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.streams{
+    text-align: center;
+}
+.kash{
+    align-items: center;
+    text-align: center;
+    font-size:25px;
+}
+
+/* FEATURED / SPEAKERS */
+.feat{
+    background-color: #3d3d3d;
+    padding: 60px 16px;
+}
+.feated{
+    display: flex;
+    gap: 20px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 0 16px;
+}
+.features{
+    margin: 0 auto;
+    margin-top: 50px;
+    font-size: 35px;
+    text-decoration:underline #ffc008  ;
+    color: white;
+}
+.img{
+    margin-top: 24px;
+    margin-right: 0;
+    max-width: 280px;
+    flex: 1 1 220px;
+}
+.founder{
+    color: white;
+    font-size: 13px;
+}
+.name{
+    color:#ffc008  ;
+}
+.creative{
+    color: white;
+    line-height: 1.4;
+    font-size: 15px;
+}
+
+/* WHY / IMG2 */
+.sec{
+    margin-top: 30px;
+}
+.sec .why{
+    text-decoration: underline  #ffc008;
+    margin: 0 auto;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.img2{
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    margin: 20px auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 1200px;
+    box-sizing: border-box;
+}
+.img2 img{
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+.lock{
+    margin-bottom: 20px;
+    line-height: 1.35;
+}
+.loc{
+    line-height: 1.2;
+}
+
+/* LANDING */
+.landing{
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.matters{
+    position: absolute;
+    color:white;
+    text-align: center;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 30px;
+    font-size: 36px;
+    font-weight: 600;
+    max-width: calc(100% - 32px);
+}
+
+/* EXCERPTS / AI / SESSIONS */
+.oct{
+    background-color: #f6f6f7;
+    display: flex;
+    padding: 20px 16px;
+    margin-bottom: 10px;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.june{
+    margin: 0;
+    margin-top: 16px;
+    flex: 1 1 260px;
+    max-width: 380px;
+}
+.ai{
+    display: flex;
+    gap: 16px;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 16px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.tech{
+    margin-top: 0;
+    line-height: 1.7;
+    flex: 1 1 320px;
+}
+
+/* IMAGE/VIDEO RESPONSIVENESS */
+img, video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* BUTTONS */
+.btn2{
+    font-size: 15px;
+    border: 1px solid #ffc008;
+    padding: 12px;
+    background-color: #ffc008;
+    font-weight:600 ;
+    border-radius: 10px;
+}
+
+/* SESSIONS */
+.sqi{
+    display: flex;
+    margin: 20px auto;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 0 16px;
+}
+.imgi{
+    border-radius: 10px;
+    margin: 0;
+    flex: 1 1 320px;
+    max-width: 520px;
+}
+
+/* ARCHIVE / PARENT GRID */
+.gparent{
+    color: #f6f6f7;
+    background-color: black;
+    margin-top: 30px;
+    padding: 20px 16px;
+}
+.parent{
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin: 20px auto;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.parent > div{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+.parent img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TESTIMONIALS */
+.room{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 16px;
+    background-color: #f6f6f7;
+    border-radius: 10px;
+    margin: 24px auto;
+    max-width: 1200px;
+    flex-wrap: wrap;
+}
+.grow{
+    margin: 0;
+    font-style: italic;
+    line-height: 1.5;
+    flex: 1 1 320px;
+}
+.room img{
+    width: 300px;
+    max-width: 40%;
+    height: auto;
+}
+
+/* FAQ BUTTONS - make them fluid on small screens */
+.got{
+    display: flex;
+    gap: 16px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
+    padding: 0 16px;
+}
+.got h1{
+    text-decoration: underline  #ffc008;
+    font-size:40px;
+    margin: 10px 0;
+}
+.got p{
+    margin: 0;
+}
+
+/* FAQ BUTTON SIZING: make widths auto so they don't force overflow */
+.btn5, .btn6, .btn7, .btn8, .btn9, .btnA {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* SIGNUP / FOOTER */
+.sign{
+    background-color: #020766;
+    color: white;
+    padding: 30px 16px;
+}
+.up{
+    margin: 0 auto;
+    font-size: xx-large;
+    text-align: center;
+}
+.are{
+    margin: 12px auto;
+    line-height: 1.3;
+    max-width: 900px;
+}
+.get{
+    padding:15px;
+    background-color: #3d3d3d;
+    color: white;
+}
+.with{
+    margin: 12px auto;
+    font-size:13px;
+    max-width: 900px;
+    text-align: center;
+}
+.done{
+    display: flex;
+    gap: 16px;
+    margin: 10px auto;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.done h1{
+    color: #3d3d3d;
+    font-size: 30px;
+}
+
+/* --- EXISTING CSS ABOVE --- */
+
+/* --- MEDIA QUERIES FOR RESPONSIVE DESIGN --- */
+
+/* Medium screens (tablet) */
+@media (max-width: 1024px) {
+    .list {
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .dis {
+        flex-direction: column;
+        margin-left: 0;
+        margin-top: 20px;
+        padding: 0 16px;
+    }
+    .tallk {
+        flex-direction: column;
+        gap: 24px;
+        margin-left: 0;
+    }
+    .logo {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .feated {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 20px;
+    }
+    .img2 {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 20px;
+    }
+    .oct, .ai, .sqi, .parent, .got {
+        flex-direction: column;
+        margin-left: 0;
+        gap: 16px;
+    }
+    .session h3 {
+        margin-left: 20px;
+        font-size: 30px;
+    }
+    .matters {
+        margin-left: 0;
+        font-size: 32px;
+    }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 768px) {
+    .dis h1, .dis .r, .dis span {
+        font-size: 1rem;
+    }
+    .dis .btn1 {
+        padding: 15px 25px;
+        font-size: 30px;
+    }
+    .features {
+        font-size: 28px;
+        margin-left: 0;
+        text-align: center;
+    }
+    .tech {
+        font-size: 0.95rem;
+        margin-top: 12px;
+    }
+    .tallk video {
+        width: 100%;
+        max-width: 100%;
+    }
+    .imgi, .photo, .logo, .feated, .ai, .sqi, .parent, .got {
+        margin-left: 0;
+        padding: 0 12px;
+    }
+    .got h1 {
+        font-size: 32px;
+        margin-left: 0;
+    }
+    .matters {
+        font-size: 28px;
+        margin-left: 0;
+    }
+    .btn2, .btn3, .btn4, .btn5, .btn6, .btn7, .btn8, .btn9, .btnA {
+        padding: 10px;
+        font-size: 14px;
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .dis h1, .dis .r, .dis span {
+        font-size: 0.95rem;
+    }
+    .dis .btn1 {
+        padding: 10px 15px;
+        font-size: 25px;
+    }
+    .logo div h1, .logo div p {
+        font-size: 0.9rem;
+    }
+    .feated, .img2, .ai, .sqi, .parent, .got {
+        flex-direction: column;
+        gap: 12px;
+        margin-left: 0;
+        padding: 0 12px;
+    }
+    .matters {
+        font-size: 20px;
+        margin-left: 0;
+    }
+    .got h1 {
+        font-size: 28px;
+        margin-left: 0;
+    }
+    .landing img {
+        height: auto;
+    }
+    .room img {
+        max-width: 100%;
+        height: auto;
+    }
+    .btn5, .btn6, .btn7, .btn8, .btn9, .btnA {
+        padding-right: 16px;
+    }
+}
+
+/* Extra small (320px and below) */
+@media (max-width: 320px) {
+    .nav-bar img {
+        width: 80px;
+    }
+    .dis h1 {
+        font-size: 24px;
+    }
+    .features,
+    .why,
+    .mind,
+    .up,
+    .matters {
+        font-size: 18px;
+    }
+    .logo h1 {
+        font-size: 20px;
+    }
+    button {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+    .list li {
+        font-size: 11px;
+    }
+}
